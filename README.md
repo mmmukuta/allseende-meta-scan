@@ -20,4 +20,4 @@ Every time you share a photo, you might be unintentionally leaking your exact GP
 
 1. Clone: `git clone https://github.com/mmmukuta/allseende-meta-scan.git`
 2. Install libraries: `python -m pip install -r requirements.txt`
-3. Start: `python main.py`
+3. Start: `allseende-meta-scan.py`
